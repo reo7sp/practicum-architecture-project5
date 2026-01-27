@@ -1,0 +1,15 @@
+*.bkp
+Task4/certs/
+audit.log
+*.tmp
+*.log.gz
+*.swp
+*~
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.pytest_cache/
+.DS_Store
+Thumbs.db
